@@ -7,7 +7,6 @@ File: WebSocketConfig.java */
 package com.github.prajjwal.websocketdemo.config;
 
 import com.github.prajjwal.websocketdemo.handler.ChatWebSocketHandler;
-import lombok.NonNull;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.socket.config.annotation.EnableWebSocket;
 import org.springframework.web.socket.config.annotation.WebSocketConfigurer;
