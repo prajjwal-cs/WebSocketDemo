@@ -52,7 +52,7 @@ public class ClientManager {
         return clients.size();
     }
 
-    public void senMessageToAllClients(Message message) {
+    public void sendMessageToAllClients(Message message) {
         String jsonMessage;
         try {
             jsonMessage = objectMapper.writeValueAsString(message);
