@@ -78,7 +78,7 @@ public class ChatWebSocketHandler implements WebSocketHandler {
 
         Message disconnectionMessage = new Message(
                 "SERVER",
-                "Client: " + session.getId() + " lest the chat. Total clients: " + clientManager.getClientsCount(),
+                "Client: " + session.getId() + " left the chat. Total clients: " + clientManager.getClientsCount(),
                 LocalDateTime.now().format(DateTimeFormatter.ISO_LOCAL_DATE_TIME)
         );
         clientManager.sendMessageToAllClients(disconnectionMessage);
