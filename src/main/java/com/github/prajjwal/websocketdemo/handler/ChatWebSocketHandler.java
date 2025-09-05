@@ -59,7 +59,7 @@ public class ChatWebSocketHandler implements WebSocketHandler {
 
             Message errorMessage = new Message(
                     "SERVER",
-                    "Error proccessing message: " + e.getMessage(),
+                    "Error processing message: " + e.getMessage(),
                     LocalDateTime.now().format(DateTimeFormatter.ISO_LOCAL_DATE_TIME)
             );
             sendMessage(session, errorMessage);

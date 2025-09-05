@@ -14,10 +14,10 @@ import org.springframework.web.bind.annotation.*;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.HashMap;
-import java.util.Locale;
 import java.util.Map;
 
-@RestController("/api")
+@RestController
+@RequestMapping("/api")
 @CrossOrigin(origins = "*")
 public class WebSocketController {
     private final ClientManager clientManager = ClientManager.getInstance();
@@ -28,7 +28,7 @@ public class WebSocketController {
         status.put("status", "running");
         status.put("connectedClients", clientManager.getClientsCount());
         status.put("sessionIds", clientManager.getAllSessionIds());
-        status.put("endpoint", "ws://localhost:8080/chat");
+        status.put("server", "ws://localhost:8080/chat");
         return status;
     }
 

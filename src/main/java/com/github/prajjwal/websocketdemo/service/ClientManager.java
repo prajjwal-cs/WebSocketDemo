@@ -12,7 +12,6 @@ import org.springframework.web.socket.TextMessage;
 import org.springframework.web.socket.WebSocketSession;
 
 import java.io.IOException;
-import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.logging.Logger;
 
@@ -71,8 +70,8 @@ public class ClientManager {
                         }
                     } catch (IOException e) {
                         logger.severe("Error message sending to client " + session.getId() + " : " + e.getMessage());
-                        CompletableFuture.runAsync(() -> removeClient(session.getId()));
-//                        removeClient(session.getId());
+//                        CompletableFuture.runAsync(() -> removeClient(session.getId()));
+                        removeClient(session.getId());
                     }
                 });
     }
